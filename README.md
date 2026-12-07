@@ -29,7 +29,7 @@ Amo **Python**, adoro **Java** e, secundariamente, também sei **C/C++** | **C#*
 </p>
 
 ## 🎯 Foco de atuação
-Meu foco é a atuação no ramo de **cibersegurança**, **automação** e **IA** (como *Machine Learning*).
+Meu foco é a atuação nos ramos de **cibersegurança**, **automação** e **IA** (como *Machine Learning*).
 
 <div align="center">
 <table>
