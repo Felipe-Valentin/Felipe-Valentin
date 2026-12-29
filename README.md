@@ -87,7 +87,8 @@ Não só no âmbito político, prezo pelas ideias difundidas pelo ilustre **Dr. 
 </div>
 
 <!--
-Controladores internos meus:
+Controladores internos meus (ignore essa seção):
+
 evaporationProtocol: false
 useCipher: false
 ensureCipher: true
