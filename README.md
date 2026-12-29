@@ -86,11 +86,9 @@ Não só no âmbito político, prezo pelas ideias difundidas pelo ilustre **Dr. 
   </h2>
 </div>
 
-<sub>Controladores internos meus <b>(ignore essa seção)</b>:
-<br/>
+<!--
+Controladores internos meus:
 evaporationProtocol: false
-<br/>
 useCipher: false
-<br/>
 ensureCipher: true
-</sub>
+-->
