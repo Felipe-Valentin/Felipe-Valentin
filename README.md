@@ -89,7 +89,7 @@ Não só no âmbito político, prezo pelas ideias difundidas pelo ilustre **Dr. 
 <!--
 Controladores internos meus (ignore essa seção):
 
-evaporationProtocol: false
+evaporationProtocol: true
 useCipher: false
 ensureCipher: true
 -->
